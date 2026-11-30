@@ -1,0 +1,14 @@
+# The captures live on Hugging Face; download them into the repository root (see README, Quick start)
+/risk/
+/privacy/
+/probes/
+/SHA256SUMS
+
+# Python, Jupyter and macOS artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.ipynb_checkpoints/
+.DS_Store

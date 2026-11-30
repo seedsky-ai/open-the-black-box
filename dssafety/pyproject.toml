@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dssafety"
+version = "0.1.0"
+description = "Privacy and risk probes for mixture-of-experts routing traces"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "SeedSky" }]
+dependencies = ["numpy>=1.26", "scipy>=1.11", "scikit-learn>=1.4"]
+
+[project.optional-dependencies]
+neural = ["torch>=2.2"]
+
+[project.urls]
+Privacy = "https://seedsky.ai/papers/open-the-black-box/index.en"
+Risk = "https://seedsky.ai/papers/open-the-black-box/risk.en"
+
+[project.scripts]
+dssafety = "dssafety.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
